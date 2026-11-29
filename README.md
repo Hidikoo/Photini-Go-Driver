@@ -49,9 +49,9 @@
 | **GDPR** | ✅ By design | Embedded in schema, API logic & AI workflows |
 | **EU AI Act** | ✅ By design | Embedded in schema, API logic & AI workflows |
 | **UN CRC** | ✅ By design | Embedded in schema, API logic & AI workflows |
-| **ISO 27001** | 🔄 In preparation | 2027 |
-| **ISO 27701** | 🔄 In preparation | 2027 |
-| **ISO 42001** | 🔄 In preparation | 2027 |
+| **ISO 27001** | 🔄 In preparation | 2028 |
+| **ISO 27701** | 🔄 In preparation | 2028 |
+| **ISO 42001** | 🔄 In preparation | 2028 |
 
 **Learn more:** [Compliance Principles v1.2 — interactive edition at photini.org](https://photini.org)
 
