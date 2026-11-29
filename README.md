@@ -3,6 +3,10 @@
 **Next-Generation Advocacy & Compliance Platform**  
 *AI-powered • Privacy-first • Trauma-informed*
 
+![Lady Justice guiding the course — the human keeps the wheel, the principles guide the hand](./docs/images/hero-justice-and-captain.png)
+
+*The human keeps the wheel; the principles guide the hand.* ⚖️
+
 ---
 
 ## Welcome
